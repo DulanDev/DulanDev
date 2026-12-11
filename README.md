@@ -17,6 +17,9 @@ my interests in photography, music, and developer tooling.
 - **[AspectFit Studio](https://aspectfitstudio.com)**:
   a web app for resizing and preparing images for social media, without cropping and all in the browser.
   1,000+ monthly users. Built with Nuxt, TypeScript, and HTML Canvas.
+- **[QuickBrownFox](https://github.com/DulanDev/QuickBrownFox)**:
+  an MCP server and Firefox extension that let Claude, Cursor, Copilot and other AI apps read and control your real Firefox, with your consent.
+  Built with TypeScript.
 - **[WhatsTheNextChord](https://whatsthenextchord.com)**:
   a songwriting tool that suggests the next chord based on real chord progressions.
   Built with Nuxt and TypeScript, on the Frontpanel UI kit.
